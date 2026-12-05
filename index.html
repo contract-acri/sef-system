@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; connect-src https://script.google.com https://script.googleusercontent.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>SEF — ACRI Secure Exchange of Files</title>
+  <link rel="icon" href="img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="mast">
+    <a class="wordmark" href="./"><span class="seal">SEF</span><span class="name">Secure Exchange of Files</span><span class="org">ACRI</span></a>
+    <nav id="user"><a class="btn small" href="app.html">Sender sign-in</a></nav>
+  </header>
+  <main class="wrap">
+    <section class="front">
+      <div>
+        <div class="label">Ahmedabad Centre for Research and Innovation</div>
+        <h1>Send what must <em>not</em> leak.</h1>
+        <p class="lede">SEF is ACRI's channel for confidential documents and photographs. Every file is locked on the sender's computer before it leaves, and only the people it is addressed to can open it, after proving who and where they are.</p>
+        <div class="row" style="margin-top:26px">
+          <a class="btn primary" href="app.html">Send a secure message <span class="arrow">→</span></a>
+        </div>
+      </div>
+      <aside class="specimen" aria-label="What protects every message">
+        <header><span class="label">Protection register</span><span class="label">v2</span></header>
+        <div class="seal-lg" data-seal="draw"></div>
+        <ol>
+          <li><span><b>Encrypted before upload.</b> AES-256 in the sender's browser; our servers hold only ciphertext.</span></li>
+          <li><span><b>Named recipients.</b> Each person gets a personal link and must confirm their email with a one-time token.</span></li>
+          <li><span><b>Location and live photo.</b> Recipients share their location and take a camera photo before anything opens.</span></li>
+          <li><span><b>Confidential photos.</b> View-only, counted views, timed viewing, press-and-hold to reveal.</span></li>
+          <li><span><b>Traceable.</b> Every view carries the viewer's name, email, place and time, and is logged.</span></li>
+          <li><span><b>Temporary.</b> Messages expire, and the sender can withdraw them at any moment.</span></li>
+        </ol>
+      </aside>
+    </section>
+    <section class="received">
+      <div class="label">Received a message?</div>
+      <p>Open it with the <strong>Access Secure Private Message</strong> button in your email. The link is personal and carries the key that decrypts the message, so please don't forward it.</p>
+    </section>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="js/guilloche.js"></script>
+  <footer class="foot"><span>ACRI · Ahmedabad Centre for Research and Innovation</span><span>sef.acriindia.org.in</span><span>Support · sef@journals.acriindia.org</span></footer>
+</body>
+</html>
